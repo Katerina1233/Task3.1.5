@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    <%= htmlWebpackPlugin.options.title %>
+  </title>
+</head>
+
+<body>
+  <div class="page">
+    <section class="burger">
+      <div class="burger__container">
+        <div class="burger__header">
+          <button class="burger__icon close-burger" aria-label="Закрыть меню"></button>
+          <span class="burger__logo" href="#"></span>
+          <button class="burger__icon search-burger" aria-label="Поиск"></button>
+        </div>
+        <ul class="burger__list">
+          <li class="burger__list-element">Ремонт техники</li>
+          <li class="burger__list-element burger__list-element_active">Услуги и сервисы</li>
+          <li class="burger__list-element">Корпоративным клиентам</li>
+          <li class="burger__list-element">Продавцам техники</li>
+          <li class="burger__list-element">Партнерам</li>
+          <li class="burger__list-element">Производителям</li>
+          <li class="burger__list-element">Наши сервисные центры</li>
+          <li class="burger__list-element">Контакты</li>
+        </ul>
+        <div class="burger__footer">
+          <div class="burger__footer-icons">
+            <button class="burger__icon open-phone-burger" aria-label="Позвонить"></button>
+            <button class="burger__icon open-chat-burger" aria-label="Написать в чат"></button>
+            <button class="burger__icon profile-burger" aria-label="Профиль"></button>
+          </div>
+          <a class="burger__mail" href="mailto:mail@cps.com">mail@cps.com</a>
+          <a class="burger__phone" href="tel:88008908900">8 800 890 8900</a>
+          <ul class="burger__lang-list">
+            <li class="burger__lang burger__lang_active">RU</li>
+            <li class="burger__lang">EN</li>
+            <li class="burger__lang">CH</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <div class="popup chat">
+      <div class="popup__container">
+        <button type="button" class="popup__close close-chat"></button>
+        <h2 class="popup__title">Обратная связь</h2>
+        <form action="#" class="popup__form valid__form">
+          <input type="text" class="popup__input valid__name" placeholder="Имя" name="text" required>
+          <span class="error-message name-error"></span> <!-- Сообщение об ошибке -->
+    
+          <input type="tel" class="popup__input valid__phone" placeholder="Телефон" name="phone" required>
+          <span class="error-message phone-error"></span> <!-- Сообщение об ошибке -->
+    
+          <input type="email" class="popup__input valid__email" placeholder="Электронная почта" name="mail" required>
+          <span class="error-message email-error"></span> <!-- Сообщение об ошибке -->
+    
+          <textarea name="message" class="popup__textarea valid__message" placeholder="Сообщение" required></textarea>
+          <span class="error-message message-error"></span> <!-- Сообщение об ошибке -->
+    
+          <p class="popup__message">
+            Нажимая “отправить”, вы даете согласие на 
+            <span class="popup__span">обработку персональных данных</span> и
+            соглашаетесь с нашей <span class="popup__span">политикой конфиденциальности</span>
+          </p>
+          <button type="submit" class="popup__submit">Отправить</button>
+        </form>
+      </div>
+    </div>    
+    <div class="popup phone">
+      <div class="popup__container">
+        <button type="button" class="popup__close close-phone"></button>
+        <h2 class="popup__title">Заказать звонок</h2>
+        <form action="#" class="popup__form valid__form">
+          <input type="tel" class="popup__input valid__phone" placeholder="Телефон" name="phone" required>
+          <span class="error-message phone-error"></span> <!-- Сообщение об ошибке -->
+          <p class="popup__message">Нажимая “отправить”, вы даете согласие на 
+            <span class="popup__span">обработку персональных данных</span> и
+            соглашаетесь с нашей <span class="popup__span">политикой конфиденциальности</span></p>
+          <button type="submit" class="popup__submit">Отправить</button>
+        </form>
+      </div>
+    </div>
+    <header class="header">
+      <button class="header__icon open-burger"></button>
+      <div class="header__line_tablet"></div>
+      <div class="header__logo"></div>
+      <div class="header__tablet-icons">
+        <button class="header__icon open-phone"></button>
+        <button class="header__icon open-chat"></button>
+        <button class="header__icon profile-icon"></button>
+      </div>
+      <div class="header__line"></div>
+      <button class="header__icon repair-icon"></button>
+      <button class="header__icon checkstatus-icon"></button>
+    </header>
+    <main class="main">
+      <section class="content">
+        <div class="main-title">
+          <div class="main-title__line"></div>
+          <h1 class="main-title__title">Услуги и сервисы</h1>
+          <div class="main-title__container">
+            <div class="main-title__element">
+              <p class="main-title__paragraph">Оставить заявку</p>
+              <button class="main-title__icon repair-icon"></button>
+            </div>
+            <div class="main-title__element">
+              <p class="main-title__paragraph">Статус ремонта</p>
+              <button class="main-title__icon checkstatus-icon"></button>
+            </div>
+          </div>
+        </div>
+        <nav class="menu">
+          <ul class="menu__list">
+            <li class="menu__element menu__element_active">Ремонтируемые устройства </li>
+            <li class="menu__element">Ремонтируемые бренды</li>
+            <li class="menu__element">Цены на услуги</li>
+            <li class="menu__element">Адреса сервисных центров</li>
+            <li class="menu__element">Специальные цены</li>
+            <li class="menu__element">Отзывы</li>
+          </ul>
+        </nav>
+        <article class="article">
+          <div class="article__container">
+            <p class="article__paragraph">
+              Мы являемся авторизованным сервисным центром по ремонту техники Dell. Только у нас вы можете
+              отремонтировать свой ноутбук Dell с официальной гарантией производителя.
+              <br><br>
+              Мы успешно работаем с 1992 года и заслужили репутацию надежного партнера, что подтверждает большое
+              количество постоянных клиентов. Мы гордимся тем, что к нам обращаются по рекомендациям и, в свою очередь,
+              советуют нас родным и близким.
+            </p>
+            <button class="read-more">Читать далее</button>
+          </div>
+          <img src="./images/main_image.jpg" alt="Обложка сайта" class="article__image">
+        </article>
+      </section>
+      <div class="section-title">Ремонт техники различных брендов</div>
+      <section class="brands">
+        <ul class="brands__list"> 
+          <li class="brands__element">
+            <img src="./images/lenovo.png" alt="Леново" class="brands__image">
+            <span class="button brands__button"></span>
+          </li>
+          <li class="brands__element">
+            <img src="./images/samsung.png" alt="Самсунг" class="brands__image">
+            <span class="button brands__button"></span>
+          </li>
+          <li class="brands__element">
+            <img src="./images/apple.png" alt="Эпл" class="brands__image">
+            <span class="button brands__button"></span>
+          </li>
+          <li class="brands__element">
+            <img src="./images/viewsonic.png" alt="вьюсоник" class="brands__image">
+            <span class="button brands__button"></span>
+          </li>
+          <li class="brands__element">
+            <img src="./images/bosch.png" alt="бош" class="brands__image">
+            <span class="button brands__button"></span>
+          </li>
+          <li class="brands__element">
+            <img src="./images/hp.png" alt="хп" class="brands__image">
+            <span class="button brands__button"></span>
+          </li>
+          <li class="brands__element">
+            <img src="./images/acer.png" alt="асер" class="brands__image">
+            <span class="button brands__button"></span>
+          </li>
+          <li class="brands__element">
+            <img src="./images/sony.png" alt="Сони" class="brands__image">
+            <span class="button brands__button"></span>
+          </li>
+          <li class="brands__element">
+            <img src="./images/lenovo.png" alt="Леново" class="brands__image">
+            <span class="button brands__button"></span>
+          </li>
+          <li class="brands__element">
+            <img src="./images/samsung.png" alt="Самсунг" class="brands__image">
+            <span class="button brands__button"></span>
+          </li>
+          <li class="brands__element">
+            <img src="./images/apple.png" alt="Эпл" class="brands__image">
+            <span class="button brands__button"></span>
+          </li>
+        </ul>
+        <div class="swiper-pagination"></div>
+        <button class="read-more">Показать все</button>
+      </section>
+      <div class="section-title">Ремонт различных видов техники</div>
+      <section class="tech">
+        <ul class="tech__list">
+          <li class="tech__element">Ремонт ноутбуков
+            <span class="button tech__button"></span>
+          </li>
+          <li class="tech__element">Ремонт планшетов
+            <span class="button tech__button"></span>
+          </li>
+          <li class="tech__element">Ремонт ПК
+            <span class="button tech__button"></span>
+          </li>
+          <li class="tech__element">Ремонт монитора
+            <span class="button tech__button"></span>
+          </li>
+          <li class="tech__element">Ремонт планшетов
+            <span class="button tech__button"></span>
+          </li>
+          <li class="tech__element">Ремонт ПК
+            <span class="button tech__button"></span>
+          </li>
+          <li class="tech__element">Ремонт монитора
+            <span class="button tech__button"></span>
+          </li>
+        </ul>
+        <div class="swiper-pagination"></div>
+        <button class="read-more-tech">Показать все</button>
+      </section>
+      <div class="section-title">Цены на услуги</div>
+      <section class="price">
+        <div class="price__table-title">
+          <span class="price__service">Ремонтные услуги</span>
+          <span class="price__value">Цена</span>
+          <span class="price__time">Срок</span>
+        </div>
+        <ul class="price__list">
+          <li class="price__element">
+            <span class="price__service">Диагностика</span>
+            <span class="price__value">Бесплатно</span>
+            <span class="price__time">30 мин</span>
+            <button class="price__button">ЗАКАЗАТЬ</button>
+          </li>
+          <li class="price__element">
+            <span class="price__service">Замена дисплея</span>
+            <span class="price__value">1000 &#8381;</span>
+            <span class="price__time">30-120 мин</span>
+            <button class="price__button">ЗАКАЗАТЬ</button>
+          </li>
+          <li class="price__element">
+            <span class="price__service">Замена полифонического динамика</span>
+            <span class="price__value">1000 &#8381;</span>
+            <span class="price__time">30-120 мин</span>
+            <button class="price__button">ЗАКАЗАТЬ</button>
+          </li>
+
+          <li class="price__element">
+            <span class="price__service">Тестирование с выдачей технического заключения</span>
+            <span class="price__value">1000 &#8381;</span>
+            <span class="price__time">30-120 мин</span>
+            <button class="price__button">ЗАКАЗАТЬ</button>
+          </li>
+          <li class="price__element">
+            <span class="price__service">Замена программного обеспечения</span>
+            <span class="price__value">1000 &#8381;</span>
+            <span class="price__time">30-120 мин</span>
+            <button class="price__button">ЗАКАЗАТЬ</button>
+          </li>
+        </ul>
+        <div class="swiper-pagination"></div>
+      </section>
+      <section class="offer">
+        <p class="offer__text">
+          Все цены указаны с учетом НДС. Стоимость ремонта указана на единичную услугу. Для
+          получения коммерческого предложения на постоянное обслуживание, оставьте заявку.
+        </p>
+        <p class="offer__link">Получить коммерческое предложение </p>
+      </section>
+      <footer class="footer">
+        <span class="footer__text">
+          © 2019 CPS<br>
+          Разработано командой Apesong
+        </span>
+        <span class="footer__text">
+          Политика конфиденциальности
+        </span>
+        <span class="footer__text">
+          Информация, размещенная на данной странице, не является публичной офертой
+        </span>
+      </footer>
+    </main>
+  </div>
+</body>
+
+</html>
